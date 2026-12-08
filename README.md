@@ -18,7 +18,7 @@
 
 ### 📂 Projects
 - 🏢 Business Portal (HR, Payroll, O2D, WIP) — *demo coming soon*
-- 🔎 [Crime Data Analysis — SQL](https://github.com/sonu380/my-sql-practice)
+- 🔎 [Crime Data Analysis — SQL](https://github.com/sonu380/crime-data-analysis-sql)
 - 🛒 Retail Performance Dashboard — *coming soon*
 
 ### 📫 Open to freelance work
