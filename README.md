@@ -1,16 +1,25 @@
-## Hi there 👋
+### 👋 Hi, I'm Sonu Kumar
 
-<!--
-**sonu380/sonu380** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**MIS Analyst & Developer** with 3+ years of experience. I turn messy business data into **clean reports, dashboards and web tools** that teams actually use.
 
-Here are some ideas to get you started:
+**🚀 Currently** — MIS Analyst & Developer at **Dutta Heritage**: built a company-wide web portal (Python/Flask) covering HR & payroll, order-to-delivery workflow, production tracking, inventory and role-based dashboards.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ What I can build for you
+- 🌐 Internal web portals & business tools — Python, Flask
+- 📊 Google Sheets automation with Apps Script — auto-reports, trackers, workflows
+- 📈 Dashboards in Power BI, Zoho Analytics and Tableau
+- 🤝 Zoho CRM lead, call and revenue reporting
+- 🧹 Data cleaning & validation, Excel (Power Query, Pivot Tables), SQL
+
+### 💼 Experience
+- **Dutta Heritage** — MIS Analyst & Developer (Sep 2026 – Present)
+- **Trikuta Global Technology** — MIS Analyst (2025 – 2026)
+- **JITM Skills** — MIS Analyst (2023 – 2025)
+
+### 📂 Projects
+- 🏢 Business Portal (HR, Payroll, O2D, WIP) — *demo coming soon*
+- 🔎 [Crime Data Analysis — SQL](https://github.com/sonu380/my-sql-practice)
+- 🛒 Retail Performance Dashboard — *coming soon*
+
+### 📫 Open to freelance work
+[LinkedIn](https://www.linkedin.com/in/sonu380)
